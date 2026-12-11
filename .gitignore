@@ -1,0 +1,30 @@
+# Local build, emulator output and dependencies
+/build/
+/verification/
+/mission*/verification/
+/node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.env
+.env.*
+
+# Mission assets are generated from source and the committed bitmap font.
+/mission*/assets/*
+!/mission*/assets/font.json
+
+# Generated presentation data; native portrait inputs remain tracked.
+/presentation/*.bin
+/presentation/*.rle
+/presentation/*.inc
+/presentation/*.json
+/presentation/*.png
+/presentation/*.gif
+
+# One current release only; previews and intermediate ROMs stay local.
+/release/*
+!/release/cyber-furry-hunter-3d-ntsc.nes
+!/release/SHA256SUMS
+!/release/build-manifest.json

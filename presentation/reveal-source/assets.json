@@ -1,0 +1,24 @@
+{
+  "screen": [
+    256,
+    240
+  ],
+  "tiles_used": 206,
+  "tile_capacity": 256,
+  "palettes": 4,
+  "nes_colors": [
+    "$0F",
+    "$00",
+    "$2A",
+    "$30",
+    "$36"
+  ],
+  "palette_remapped_pixels_all_frames": 0,
+  "animation_frames": 10,
+  "animation_updates": 3,
+  "step_pixels": 2,
+  "margin_pixels": 4,
+  "seconds_per_cycle": 2.0,
+  "rom_bytes": 24592,
+  "sha256": "b4935d30ad54da5a3e8e56dd67f7fd99fdf0ac689f467d79e29c2d4893f14a22"
+}

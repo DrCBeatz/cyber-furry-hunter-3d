@@ -1,0 +1,58 @@
+{
+  "description": "Native NES Chungus-6502 ending portrait assets; included locally so rebuilding never requires image-generation services or other projects.",
+  "files": {
+    "chr.bin": {
+      "bytes": 8192,
+      "sha256": "86b0c9740c20f65246ddc7f643d2c2be4cb062b6bd3819605c592ebcaa966529",
+      "source_file": "presentation/reveal-source/chr.bin"
+    },
+    "nametable.bin": {
+      "bytes": 1024,
+      "sha256": "1c76c57bfcf6d9676163fe79c4f8036c97ee43254da6ccffde1d2a1ea58e8eaf",
+      "source_file": "presentation/reveal-source/nametable.bin"
+    },
+    "palette.bin": {
+      "bytes": 16,
+      "sha256": "e2dc4f66e06297e34b4bf9093a08c1da6201aaee6a6649b7e3cdf15d718f841e",
+      "source_file": "presentation/reveal-source/palette.bin"
+    },
+    "visor.json": {
+      "bytes": 896,
+      "sha256": "9e623bd74e5ded7d4facbecd7105dcf5e92c2d8ec6ba9aa1902fe2c3c01a3f24",
+      "source_file": "presentation/reveal-source/visor.json"
+    },
+    "assets.json": {
+      "bytes": 445,
+      "sha256": "5a2119200b867c8b0b487a290cbf92c5493206656ec0a2fd6b92df0933de553c",
+      "source_file": "presentation/reveal-source/assets.json"
+    }
+  },
+  "preview_rgb_by_nes_color": {
+    "15": [
+      0,
+      0,
+      0
+    ],
+    "0": [
+      82,
+      82,
+      82
+    ],
+    "42": [
+      43,
+      244,
+      3
+    ],
+    "48": [
+      255,
+      255,
+      255
+    ],
+    "54": [
+      255,
+      209,
+      199
+    ]
+  },
+  "source_note": "Adapted from a user-supplied Big Chungus reference during development; see docs/ASSETS.md for provenance and licensing scope."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "cyber-furry-hunter-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build verification for the Cyber-Furry Hunter 3D NES game",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "test:banking": "node tests/check_banking.mjs && node tests/check_shared_interrupts.mjs",
+    "test:spark": "node tests/check_spark_banking.mjs && node tests/check_spark_ram_restore.mjs",
+    "test:guide": "node tests/check_system_guide.mjs",
+    "test:reveal": "node tests/check_reveal_typewriter.mjs",
+    "test:campaign": "node tests/play_campaign.mjs",
+    "test:native:guide": "python3 tests/mesen_system_guide.py",
+    "test:native:reveal": "python3 tests/mesen_reveal.py"
+  },
+  "devDependencies": {
+    "jsnes": "2.0.0"
+  },
+  "license": "MIT"
+}

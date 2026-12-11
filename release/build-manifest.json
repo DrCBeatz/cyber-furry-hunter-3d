@@ -1,0 +1,3430 @@
+{
+  "name": "Cyber-Furry Hunter 3d",
+  "buildRole": "Standalone four-mission campaign",
+  "playtestFilename": "cyber-furry-hunter-3d-ntsc.nes",
+  "variants": [
+    {
+      "rom": "cyber-furry-hunter-3d-ntsc.nes",
+      "sha256": "aeee6d133aa301de059d15f7b30182b2af3a5ec1775c865cb3ed9420525a0177"
+    }
+  ],
+  "mapper": 1,
+  "region": "NTSC",
+  "prgRomBytes": 262144,
+  "prgRamBytes": 8192,
+  "chrRamBytes": 8192,
+  "prgMode": "32 KiB MMC1 windows",
+  "physicalConsoleTested": false,
+  "overclockRequired": false,
+  "directStartMission": 1,
+  "missions": [
+    {
+      "number": 1,
+      "source": "mission01",
+      "runtimeLowerBank": 0,
+      "presentationLowerBank": 2,
+      "memorySegments": {
+        "ZEROPAGE": {
+          "start": 0,
+          "end": 245,
+          "bytes": 246
+        },
+        "INTERNAL": {
+          "start": 512,
+          "end": 1747,
+          "bytes": 1236
+        },
+        "BSS": {
+          "start": 24576,
+          "end": 31978,
+          "bytes": 7403
+        },
+        "BOOTDATA": {
+          "start": 32768,
+          "end": 37919,
+          "bytes": 5152
+        },
+        "SQLOW": {
+          "start": 32768,
+          "end": 33279,
+          "bytes": 512
+        },
+        "HYBRIDTABLES": {
+          "start": 33280,
+          "end": 34171,
+          "bytes": 892
+        },
+        "RASTERTABLES": {
+          "start": 34176,
+          "end": 34559,
+          "bytes": 384
+        },
+        "BANKDATA": {
+          "start": 34560,
+          "end": 38767,
+          "bytes": 4208
+        },
+        "BANKCODE": {
+          "start": 38768,
+          "end": 48296,
+          "bytes": 9529
+        },
+        "SPARKCODE": {
+          "start": 44623,
+          "end": 46583,
+          "bytes": 1961
+        },
+        "SPARKDATA": {
+          "start": 46584,
+          "end": 46653,
+          "bytes": 70
+        },
+        "RODATA": {
+          "start": 48297,
+          "end": 48442,
+          "bytes": 146
+        },
+        "BANKTAIL": {
+          "start": 48443,
+          "end": 48617,
+          "bytes": 175
+        },
+        "PAUSECODE": {
+          "start": 48618,
+          "end": 49138,
+          "bytes": 521
+        },
+        "CODE": {
+          "start": 49152,
+          "end": 65266,
+          "bytes": 16115
+        },
+        "CAMPAIGN": {
+          "start": 65376,
+          "end": 65505,
+          "bytes": 130
+        }
+      },
+      "runtimeLowerFreeBytes": 13,
+      "discardedIntermediateDisplayAssetBytes": 5152,
+      "runtimeUpperFreeBytes": 109,
+      "sparkOverlay": {
+        "bank": 6,
+        "start": 44623,
+        "end": 46653,
+        "bytes": 2031,
+        "protectedFrom": 48134
+      },
+      "cartridgeRAMFreeBytes": 781,
+      "cartridgeRAMHeadroom": {
+        "ordinaryStateBytes": 781,
+        "afterExecutableCodeBytes": 0
+      },
+      "zeroPageFreeBytes": 10,
+      "internalRAMFreeBytes": 300,
+      "geometry": {
+        "vertices": 110,
+        "edges": 116,
+        "sharedPoints": 39
+      }
+    },
+    {
+      "number": 2,
+      "source": "mission02",
+      "runtimeLowerBank": 4,
+      "presentationLowerBank": 2,
+      "memorySegments": {
+        "ZEROPAGE": {
+          "start": 0,
+          "end": 242,
+          "bytes": 243
+        },
+        "INTERNAL": {
+          "start": 512,
+          "end": 2044,
+          "bytes": 1533
+        },
+        "BSS": {
+          "start": 24576,
+          "end": 32759,
+          "bytes": 8184
+        },
+        "BOOTDATA": {
+          "start": 32768,
+          "end": 37919,
+          "bytes": 5152
+        },
+        "SQLOW": {
+          "start": 32768,
+          "end": 33279,
+          "bytes": 512
+        },
+        "HYBRIDTABLES": {
+          "start": 33280,
+          "end": 34171,
+          "bytes": 892
+        },
+        "RASTERTABLES": {
+          "start": 34176,
+          "end": 34559,
+          "bytes": 384
+        },
+        "BANKDATA": {
+          "start": 34560,
+          "end": 38330,
+          "bytes": 3771
+        },
+        "BANKCODE": {
+          "start": 38331,
+          "end": 48053,
+          "bytes": 9723
+        },
+        "SPARKCODE": {
+          "start": 44092,
+          "end": 46052,
+          "bytes": 1961
+        },
+        "SPARKDATA": {
+          "start": 46053,
+          "end": 46127,
+          "bytes": 75
+        },
+        "RODATA": {
+          "start": 48054,
+          "end": 48199,
+          "bytes": 146
+        },
+        "BANKTAIL": {
+          "start": 48200,
+          "end": 48255,
+          "bytes": 56
+        },
+        "PAUSECODE": {
+          "start": 48256,
+          "end": 48958,
+          "bytes": 703
+        },
+        "CODE": {
+          "start": 49152,
+          "end": 65303,
+          "bytes": 16152
+        },
+        "CAMPAIGN": {
+          "start": 65376,
+          "end": 65505,
+          "bytes": 130
+        }
+      },
+      "runtimeLowerFreeBytes": 193,
+      "discardedIntermediateDisplayAssetBytes": 5152,
+      "runtimeUpperFreeBytes": 72,
+      "sparkOverlay": {
+        "bank": 10,
+        "start": 44092,
+        "end": 46127,
+        "bytes": 2036,
+        "protectedFrom": 47600
+      },
+      "cartridgeRAMFreeBytes": 0,
+      "cartridgeRAMHeadroom": {
+        "ordinaryStateBytes": 0,
+        "afterExecutableCodeBytes": 0
+      },
+      "zeroPageFreeBytes": 13,
+      "internalRAMFreeBytes": 3,
+      "geometry": {
+        "vertices": 105,
+        "edges": 118,
+        "sharedPoints": 37
+      }
+    },
+    {
+      "number": 3,
+      "source": "mission03",
+      "runtimeLowerBank": 8,
+      "presentationLowerBank": 2,
+      "memorySegments": {
+        "ZEROPAGE": {
+          "start": 0,
+          "end": 224,
+          "bytes": 225
+        },
+        "INTERNAL": {
+          "start": 512,
+          "end": 1255,
+          "bytes": 744
+        },
+        "BSS": {
+          "start": 24576,
+          "end": 30270,
+          "bytes": 5695
+        },
+        "SPARKCODE": {
+          "start": 30720,
+          "end": 32281,
+          "bytes": 1562
+        },
+        "BOOTDATA": {
+          "start": 32768,
+          "end": 37919,
+          "bytes": 5152
+        },
+        "SQLOW": {
+          "start": 32768,
+          "end": 33279,
+          "bytes": 512
+        },
+        "HYBRIDTABLES": {
+          "start": 33280,
+          "end": 34171,
+          "bytes": 892
+        },
+        "RASTERTABLES": {
+          "start": 34176,
+          "end": 34559,
+          "bytes": 384
+        },
+        "BANKDATA": {
+          "start": 34560,
+          "end": 39004,
+          "bytes": 4445
+        },
+        "BANKCODE": {
+          "start": 39005,
+          "end": 48305,
+          "bytes": 9301
+        },
+        "RODATA": {
+          "start": 48306,
+          "end": 48451,
+          "bytes": 146
+        },
+        "BANKTAIL": {
+          "start": 48452,
+          "end": 48507,
+          "bytes": 56
+        },
+        "PAUSECODE": {
+          "start": 48508,
+          "end": 49037,
+          "bytes": 530
+        },
+        "CODE": {
+          "start": 49152,
+          "end": 64151,
+          "bytes": 15000
+        },
+        "SPARKDATA": {
+          "start": 64152,
+          "end": 64271,
+          "bytes": 120
+        },
+        "CAMPAIGN": {
+          "start": 65376,
+          "end": 65505,
+          "bytes": 130
+        }
+      },
+      "runtimeLowerFreeBytes": 114,
+      "discardedIntermediateDisplayAssetBytes": 5152,
+      "runtimeUpperFreeBytes": 1104,
+      "sparkOverlay": {
+        "bank": "cartridge RAM",
+        "start": 30720,
+        "bytes": 1562
+      },
+      "cartridgeRAMFreeBytes": 927,
+      "cartridgeRAMHeadroom": {
+        "ordinaryStateBytes": 449,
+        "afterExecutableCodeBytes": 478
+      },
+      "zeroPageFreeBytes": 31,
+      "internalRAMFreeBytes": 792,
+      "geometry": {
+        "vertices": 124,
+        "edges": 144,
+        "sharedPoints": 46
+      }
+    },
+    {
+      "number": 4,
+      "source": "mission04",
+      "runtimeLowerBank": 12,
+      "presentationLowerBank": 2,
+      "memorySegments": {
+        "ZEROPAGE": {
+          "start": 0,
+          "end": 217,
+          "bytes": 218
+        },
+        "INTERNAL": {
+          "start": 512,
+          "end": 1201,
+          "bytes": 690
+        },
+        "BSS": {
+          "start": 24576,
+          "end": 30178,
+          "bytes": 5603
+        },
+        "BOOTDATA": {
+          "start": 32768,
+          "end": 37919,
+          "bytes": 5152
+        },
+        "SQLOW": {
+          "start": 32768,
+          "end": 33279,
+          "bytes": 512
+        },
+        "HYBRIDTABLES": {
+          "start": 33280,
+          "end": 34171,
+          "bytes": 892
+        },
+        "RASTERTABLES": {
+          "start": 34176,
+          "end": 34559,
+          "bytes": 384
+        },
+        "BANKDATA": {
+          "start": 34560,
+          "end": 38868,
+          "bytes": 4309
+        },
+        "BANKCODE": {
+          "start": 38869,
+          "end": 47999,
+          "bytes": 9131
+        },
+        "SPARKCODE": {
+          "start": 43648,
+          "end": 45209,
+          "bytes": 1562
+        },
+        "SPARKDATA": {
+          "start": 45210,
+          "end": 45329,
+          "bytes": 120
+        },
+        "RODATA": {
+          "start": 48000,
+          "end": 48149,
+          "bytes": 150
+        },
+        "BANKTAIL": {
+          "start": 48150,
+          "end": 48205,
+          "bytes": 56
+        },
+        "PAUSECODE": {
+          "start": 48206,
+          "end": 48738,
+          "bytes": 533
+        },
+        "CODE": {
+          "start": 49152,
+          "end": 64699,
+          "bytes": 15548
+        },
+        "CAMPAIGN": {
+          "start": 65376,
+          "end": 65505,
+          "bytes": 130
+        }
+      },
+      "runtimeLowerFreeBytes": 413,
+      "discardedIntermediateDisplayAssetBytes": 5152,
+      "runtimeUpperFreeBytes": 676,
+      "sparkOverlay": {
+        "bank": 14,
+        "start": 43648,
+        "end": 45329,
+        "bytes": 1682,
+        "protectedFrom": 47158
+      },
+      "cartridgeRAMFreeBytes": 2581,
+      "cartridgeRAMHeadroom": {
+        "ordinaryStateBytes": 2581,
+        "afterExecutableCodeBytes": 0
+      },
+      "zeroPageFreeBytes": 38,
+      "internalRAMFreeBytes": 846,
+      "geometry": {
+        "vertices": 115,
+        "edges": 131,
+        "sharedPoints": 41
+      }
+    }
+  ],
+  "bridge": {
+    "campaign_reset": 65376,
+    "campaign_continue": 65461,
+    "campaign_select_runtime": 65451,
+    "campaign_select_presentation": 65456,
+    "campaign_write_prg": 65496,
+    "campaign_enter_presentation": 65474,
+    "campaign_resume_runtime": 65482
+  },
+  "campaignMissionAddress": 32767,
+  "presentationMailbox": {
+    "reason": 32760,
+    "heldButtons": 32761,
+    "mission": 32767
+  },
+  "sharedPresentation": {
+    "lower": 2,
+    "upper": 3,
+    "role": "Four-mission campaign presentation, terminal ending and animated Chungus reveal; gameplay bank windows remain isolated",
+    "entry": 32768,
+    "nmi": 32783,
+    "usedBytes": 27082,
+    "assetBytes": 23936,
+    "codeAndTablesBytes": 3146,
+    "freeBeforeBridgeBytes": 5526,
+    "reservedBridgeBytes": 160,
+    "missionCount": 4,
+    "assetReferences": 109,
+    "uniqueAssets": 41,
+    "validation": {
+      "losslessRLEStreams": 72,
+      "sharedAssetsComparedAcrossAllMissions": 22,
+      "sharedEventMetadataChecked": [
+        "boot",
+        "shutdown",
+        "completion",
+        "guide"
+      ]
+    },
+    "chrAndNametableEncoding": "Lossless count/value RLE; count0 terminates",
+    "ending": {
+      "role": "Campaign-only terminal ending after successful Mission04 results",
+      "font": {
+        "#": 1,
+        "$": 2,
+        ")": 3,
+        "+": 4,
+        "-": 5,
+        "/": 6,
+        "0": 7,
+        "1": 8,
+        "2": 9,
+        "3": 10,
+        "4": 11,
+        "5": 12,
+        "6": 13,
+        "7": 14,
+        "8": 15,
+        "9": 16,
+        "A": 17,
+        "B": 18,
+        "C": 19,
+        "D": 20,
+        "E": 21,
+        "F": 22,
+        "G": 23,
+        "H": 24,
+        "I": 25,
+        "J": 26,
+        "K": 27,
+        "L": 28,
+        "M": 29,
+        "N": 30,
+        "O": 31,
+        "P": 32,
+        "Q": 33,
+        "R": 34,
+        "S": 35,
+        "T": 36,
+        "U": 37,
+        "V": 38,
+        "W": 39,
+        "X": 40,
+        "Y": 41,
+        "Z": 42,
+        "_": 43,
+        " ": 0
+      },
+      "colorFont": {
+        "white": {
+          "#": 1,
+          "$": 2,
+          ")": 3,
+          "+": 4,
+          "-": 5,
+          "/": 6,
+          "0": 7,
+          "1": 8,
+          "2": 9,
+          "3": 10,
+          "4": 11,
+          "5": 12,
+          "6": 13,
+          "7": 14,
+          "8": 15,
+          "9": 16,
+          "A": 17,
+          "B": 18,
+          "C": 19,
+          "D": 20,
+          "E": 21,
+          "F": 22,
+          "G": 23,
+          "H": 24,
+          "I": 25,
+          "J": 26,
+          "K": 27,
+          "L": 28,
+          "M": 29,
+          "N": 30,
+          "O": 31,
+          "P": 32,
+          "Q": 33,
+          "R": 34,
+          "S": 35,
+          "T": 36,
+          "U": 37,
+          "V": 38,
+          "W": 39,
+          "X": 40,
+          "Y": 41,
+          "Z": 42,
+          "_": 43,
+          " ": 0
+        },
+        "red": {
+          "#": 129,
+          "$": 130,
+          ")": 131,
+          "+": 132,
+          "-": 133,
+          "/": 134,
+          "0": 135,
+          "1": 136,
+          "2": 137,
+          "3": 138,
+          "4": 139,
+          "5": 140,
+          "6": 141,
+          "7": 142,
+          "8": 143,
+          "9": 144,
+          "A": 145,
+          "B": 146,
+          "C": 147,
+          "D": 148,
+          "E": 149,
+          "F": 150,
+          "G": 151,
+          "H": 152,
+          "I": 153,
+          "J": 154,
+          "K": 155,
+          "L": 156,
+          "M": 157,
+          "N": 158,
+          "O": 159,
+          "P": 160,
+          "Q": 161,
+          "R": 162,
+          "S": 163,
+          "T": 164,
+          "U": 165,
+          "V": 166,
+          "W": 167,
+          "X": 168,
+          "Y": 169,
+          "Z": 170,
+          "_": 171,
+          " ": 0
+        }
+      },
+      "fixed": [
+        {
+          "row": 2,
+          "text": "CHUNGUS-6502",
+          "color": "red",
+          "column": 10,
+          "encoded": [
+            147,
+            152,
+            165,
+            158,
+            151,
+            165,
+            163,
+            133,
+            141,
+            140,
+            135,
+            137
+          ],
+          "address": 8266
+        },
+        {
+          "row": 3,
+          "text": "FINAL SYSTEM REPORT",
+          "color": "white",
+          "column": 6,
+          "encoded": [
+            22,
+            25,
+            30,
+            17,
+            28,
+            0,
+            35,
+            41,
+            35,
+            36,
+            21,
+            29,
+            0,
+            34,
+            21,
+            32,
+            31,
+            34,
+            36
+          ],
+          "address": 8294
+        }
+      ],
+      "lines": [
+        {
+          "row": 7,
+          "text": "FSI CORE OFFLINE",
+          "color": "red",
+          "column": 8,
+          "encoded": [
+            150,
+            163,
+            153,
+            0,
+            147,
+            159,
+            162,
+            149,
+            0,
+            159,
+            150,
+            150,
+            156,
+            153,
+            158,
+            149
+          ],
+          "address": 8424,
+          "dataOffset": 64,
+          "firstCharacterRefresh": 1,
+          "lastCharacterRefresh": 31
+        },
+        {
+          "row": 9,
+          "text": "RAM / GPU / CPU RECOVERED",
+          "color": "white",
+          "column": 3,
+          "encoded": [
+            34,
+            17,
+            29,
+            0,
+            6,
+            0,
+            23,
+            32,
+            37,
+            0,
+            6,
+            0,
+            19,
+            32,
+            37,
+            0,
+            34,
+            21,
+            19,
+            31,
+            38,
+            21,
+            34,
+            21,
+            20
+          ],
+          "address": 8483,
+          "dataOffset": 80,
+          "firstCharacterRefresh": 42,
+          "lastCharacterRefresh": 90
+        },
+        {
+          "row": 11,
+          "text": "EXTRACTION CONFIRMED",
+          "color": "white",
+          "column": 6,
+          "encoded": [
+            21,
+            40,
+            36,
+            34,
+            17,
+            19,
+            36,
+            25,
+            31,
+            30,
+            0,
+            19,
+            31,
+            30,
+            22,
+            25,
+            34,
+            29,
+            21,
+            20
+          ],
+          "address": 8550,
+          "dataOffset": 105,
+          "firstCharacterRefresh": 101,
+          "lastCharacterRefresh": 139
+        },
+        {
+          "row": 14,
+          "text": "MISSION COMPLETE",
+          "color": "red",
+          "column": 8,
+          "encoded": [
+            157,
+            153,
+            163,
+            163,
+            153,
+            159,
+            158,
+            0,
+            147,
+            159,
+            157,
+            160,
+            156,
+            149,
+            164,
+            149
+          ],
+          "address": 8648,
+          "dataOffset": 125,
+          "firstCharacterRefresh": 150,
+          "lastCharacterRefresh": 180
+        },
+        {
+          "row": 18,
+          "text": "CREATED BY",
+          "color": "white",
+          "column": 11,
+          "encoded": [
+            19,
+            34,
+            21,
+            17,
+            36,
+            21,
+            20,
+            0,
+            18,
+            41
+          ],
+          "address": 8779,
+          "dataOffset": 141,
+          "firstCharacterRefresh": 191,
+          "lastCharacterRefresh": 209
+        },
+        {
+          "row": 20,
+          "text": "DR C BEATZ",
+          "color": "red",
+          "column": 11,
+          "encoded": [
+            148,
+            162,
+            0,
+            147,
+            0,
+            146,
+            149,
+            145,
+            164,
+            170
+          ],
+          "address": 8843,
+          "dataOffset": 151,
+          "firstCharacterRefresh": 220,
+          "lastCharacterRefresh": 238
+        },
+        {
+          "row": 23,
+          "text": "THANK YOU FOR PLAYING",
+          "color": "white",
+          "column": 5,
+          "encoded": [
+            36,
+            24,
+            17,
+            30,
+            27,
+            0,
+            41,
+            31,
+            37,
+            0,
+            22,
+            31,
+            34,
+            0,
+            32,
+            28,
+            17,
+            41,
+            25,
+            30,
+            23
+          ],
+          "address": 8933,
+          "dataOffset": 161,
+          "firstCharacterRefresh": 249,
+          "lastCharacterRefresh": 289
+        },
+        {
+          "row": 27,
+          "text": "START TO REVEAL CHUNGUS",
+          "color": "white",
+          "column": 4,
+          "encoded": [
+            35,
+            36,
+            17,
+            34,
+            36,
+            0,
+            36,
+            31,
+            0,
+            34,
+            21,
+            38,
+            21,
+            17,
+            28,
+            0,
+            19,
+            24,
+            37,
+            30,
+            23,
+            37,
+            35
+          ],
+          "address": 9060,
+          "dataOffset": 182,
+          "firstCharacterRefresh": 300,
+          "lastCharacterRefresh": 344
+        }
+      ],
+      "characterEveryRefreshes": 2,
+      "interLineBlankRefreshes": 10,
+      "readyRefresh": 344,
+      "maximumVisibleTransferBytes": 1,
+      "nmiDuringSequence": false,
+      "musicIncluded": false,
+      "palette": [
+        15,
+        48,
+        38,
+        48,
+        15,
+        48,
+        38,
+        48,
+        15,
+        48,
+        38,
+        48,
+        15,
+        48,
+        38,
+        48,
+        15,
+        48,
+        38,
+        48,
+        15,
+        48,
+        38,
+        48,
+        15,
+        48,
+        38,
+        48,
+        15,
+        48,
+        38,
+        48
+      ],
+      "requiresFreshStart": true,
+      "heldStartDuringTypingCannotSkip": true,
+      "nextScreen": "Animated Chungus-6502 portrait reveal",
+      "replayDestination": "Fresh Start from the reveal returns to Mission01 briefing after clearing gameplay state",
+      "stateBasis": "Normal campaign completion gates component recovery and successful extraction; no invented aggregate statistics",
+      "credit": "Dr C Beatz",
+      "assetBytes": 205,
+      "expectedNametableSha256": "ef313d2d1714133a5521a4b71014f718e331f389f549f809d7171b73f3d7b195"
+    },
+    "reveal": {
+      "source": "presentation/reveal-source",
+      "source_note": "Adapted from a user-supplied Big Chungus reference during development; see docs/ASSETS.md for provenance and licensing scope.",
+      "original_sources": {
+        "chr.bin": {
+          "bytes": 8192,
+          "sha256": "86b0c9740c20f65246ddc7f643d2c2be4cb062b6bd3819605c592ebcaa966529",
+          "source_file": "presentation/reveal-source/chr.bin"
+        },
+        "nametable.bin": {
+          "bytes": 1024,
+          "sha256": "1c76c57bfcf6d9676163fe79c4f8036c97ee43254da6ccffde1d2a1ea58e8eaf",
+          "source_file": "presentation/reveal-source/nametable.bin"
+        },
+        "palette.bin": {
+          "bytes": 16,
+          "sha256": "e2dc4f66e06297e34b4bf9093a08c1da6201aaee6a6649b7e3cdf15d718f841e",
+          "source_file": "presentation/reveal-source/palette.bin"
+        },
+        "visor.json": {
+          "bytes": 896,
+          "sha256": "9e623bd74e5ded7d4facbecd7105dcf5e92c2d8ec6ba9aa1902fe2c3c01a3f24",
+          "source_file": "presentation/reveal-source/visor.json"
+        },
+        "assets.json": {
+          "bytes": 445,
+          "sha256": "5a2119200b867c8b0b487a290cbf92c5493206656ec0a2fd6b92df0933de553c",
+          "source_file": "presentation/reveal-source/assets.json"
+        }
+      },
+      "screen": [
+        256,
+        240
+      ],
+      "art_tiles": 206,
+      "font_tiles": 23,
+      "tiles_used": 229,
+      "tile_capacity": 256,
+      "palette_count": 4,
+      "sprite_palette": "All16 entries $0F (black); screen uses background only.",
+      "files": {
+        "reveal-chr.bin": {
+          "bytes": 8192,
+          "sha256": "818fc8900a2c9de8e9276f34bb480f4d4e9aa50480d29c649a29a546c9d23276"
+        },
+        "reveal-nt.bin": {
+          "bytes": 1024,
+          "sha256": "b409e07f6af7b0b9a9b7999c711019fefc29175c379e2b37e8f7ebb20c051f97"
+        },
+        "reveal-initial-nt.bin": {
+          "bytes": 1024,
+          "sha256": "1c76c57bfcf6d9676163fe79c4f8036c97ee43254da6ccffde1d2a1ea58e8eaf"
+        },
+        "reveal-palette.bin": {
+          "bytes": 32,
+          "sha256": "efde2dc84613e8510f2301cce7a5bb9232406c15154b122e1961fd64d982c1a1"
+        },
+        "reveal-chr.rle": {
+          "bytes": 2943,
+          "sha256": "5ead9c85320cfc8d72449a0be455c779889ce736caa0c12c7089a6fc1772359f"
+        },
+        "reveal-nt.rle": {
+          "bytes": 633,
+          "sha256": "f95a201c3cda29790f80db6d958ed8defb5f40976269841842bcc874c39af1de"
+        },
+        "reveal-initial-nt.rle": {
+          "bytes": 519,
+          "sha256": "ccbb4a295688e75fbb67c12af1fc3814b81b02e0aecc5fa0598c3ae241c417e0"
+        },
+        "reveal-palette.rle": {
+          "bytes": 35,
+          "sha256": "8953f75d4f525c9a66ce18372233de2fac7ca821dc197f66cf818d6e2eaee8bc"
+        }
+      },
+      "raw_chr_file": "reveal-chr.bin",
+      "raw_nt_file": "reveal-nt.bin",
+      "raw_palette_file": "reveal-palette.bin",
+      "chr_file": "reveal-chr.rle",
+      "nt_file": "reveal-initial-nt.rle",
+      "palette_file": "reveal-palette.bin",
+      "initial_raw_nt_file": "reveal-initial-nt.bin",
+      "initial_nt_file": "reveal-initial-nt.rle",
+      "final_raw_nt_file": "reveal-nt.bin",
+      "final_nt_file": "reveal-nt.rle",
+      "rle_format": "count,value pairs; count1..255; final zero count",
+      "included_bytes": 3747,
+      "compressedAssetBytes": 3462,
+      "paletteBytes": 32,
+      "animationTableBytes": 56,
+      "textTableBytes": 197,
+      "typing": {
+        "initial_delay_refreshes": 30,
+        "character_interval_refreshes": 2,
+        "line_interval_refreshes": 11,
+        "phrase_interval_refreshes": 120,
+        "post_message_pause_refreshes": 30,
+        "spaces_consume_interval": true,
+        "events": [
+          {
+            "index": 0,
+            "refresh": 30,
+            "nt_offset": 98,
+            "tile": 213,
+            "character": "Y",
+            "next_wait": 2
+          },
+          {
+            "index": 1,
+            "refresh": 32,
+            "nt_offset": 99,
+            "tile": 226,
+            "character": "O",
+            "next_wait": 2
+          },
+          {
+            "index": 2,
+            "refresh": 34,
+            "nt_offset": 100,
+            "tile": 227,
+            "character": "U",
+            "next_wait": 2
+          },
+          {
+            "index": 3,
+            "refresh": 36,
+            "nt_offset": 101,
+            "tile": 0,
+            "character": " ",
+            "next_wait": 2
+          },
+          {
+            "index": 4,
+            "refresh": 38,
+            "nt_offset": 102,
+            "tile": 211,
+            "character": "S",
+            "next_wait": 2
+          },
+          {
+            "index": 5,
+            "refresh": 40,
+            "nt_offset": 103,
+            "tile": 206,
+            "character": "A",
+            "next_wait": 2
+          },
+          {
+            "index": 6,
+            "refresh": 42,
+            "nt_offset": 104,
+            "tile": 228,
+            "character": "V",
+            "next_wait": 2
+          },
+          {
+            "index": 7,
+            "refresh": 44,
+            "nt_offset": 105,
+            "tile": 207,
+            "character": "E",
+            "next_wait": 2
+          },
+          {
+            "index": 8,
+            "refresh": 46,
+            "nt_offset": 106,
+            "tile": 219,
+            "character": "D",
+            "next_wait": 11
+          },
+          {
+            "index": 9,
+            "refresh": 57,
+            "nt_offset": 162,
+            "tile": 221,
+            "character": "H",
+            "next_wait": 2
+          },
+          {
+            "index": 10,
+            "refresh": 59,
+            "nt_offset": 163,
+            "tile": 227,
+            "character": "U",
+            "next_wait": 2
+          },
+          {
+            "index": 11,
+            "refresh": 61,
+            "nt_offset": 164,
+            "tile": 224,
+            "character": "M",
+            "next_wait": 2
+          },
+          {
+            "index": 12,
+            "refresh": 63,
+            "nt_offset": 165,
+            "tile": 206,
+            "character": "A",
+            "next_wait": 2
+          },
+          {
+            "index": 13,
+            "refresh": 65,
+            "nt_offset": 166,
+            "tile": 225,
+            "character": "N",
+            "next_wait": 2
+          },
+          {
+            "index": 14,
+            "refresh": 67,
+            "nt_offset": 167,
+            "tile": 222,
+            "character": "I",
+            "next_wait": 2
+          },
+          {
+            "index": 15,
+            "refresh": 69,
+            "nt_offset": 168,
+            "tile": 212,
+            "character": "T",
+            "next_wait": 2
+          },
+          {
+            "index": 16,
+            "refresh": 71,
+            "nt_offset": 169,
+            "tile": 213,
+            "character": "Y",
+            "next_wait": 120
+          },
+          {
+            "index": 17,
+            "refresh": 191,
+            "nt_offset": 116,
+            "tile": 206,
+            "character": "A",
+            "next_wait": 2
+          },
+          {
+            "index": 18,
+            "refresh": 193,
+            "nt_offset": 117,
+            "tile": 225,
+            "character": "N",
+            "next_wait": 2
+          },
+          {
+            "index": 19,
+            "refresh": 195,
+            "nt_offset": 118,
+            "tile": 219,
+            "character": "D",
+            "next_wait": 2
+          },
+          {
+            "index": 20,
+            "refresh": 197,
+            "nt_offset": 119,
+            "tile": 0,
+            "character": " ",
+            "next_wait": 2
+          },
+          {
+            "index": 21,
+            "refresh": 199,
+            "nt_offset": 120,
+            "tile": 223,
+            "character": "K",
+            "next_wait": 2
+          },
+          {
+            "index": 22,
+            "refresh": 201,
+            "nt_offset": 121,
+            "tile": 222,
+            "character": "I",
+            "next_wait": 2
+          },
+          {
+            "index": 23,
+            "refresh": 203,
+            "nt_offset": 122,
+            "tile": 218,
+            "character": "C",
+            "next_wait": 2
+          },
+          {
+            "index": 24,
+            "refresh": 205,
+            "nt_offset": 123,
+            "tile": 223,
+            "character": "K",
+            "next_wait": 2
+          },
+          {
+            "index": 25,
+            "refresh": 207,
+            "nt_offset": 124,
+            "tile": 207,
+            "character": "E",
+            "next_wait": 2
+          },
+          {
+            "index": 26,
+            "refresh": 209,
+            "nt_offset": 125,
+            "tile": 219,
+            "character": "D",
+            "next_wait": 11
+          },
+          {
+            "index": 27,
+            "refresh": 220,
+            "nt_offset": 180,
+            "tile": 218,
+            "character": "C",
+            "next_wait": 2
+          },
+          {
+            "index": 28,
+            "refresh": 222,
+            "nt_offset": 181,
+            "tile": 213,
+            "character": "Y",
+            "next_wait": 2
+          },
+          {
+            "index": 29,
+            "refresh": 224,
+            "nt_offset": 182,
+            "tile": 217,
+            "character": "B",
+            "next_wait": 2
+          },
+          {
+            "index": 30,
+            "refresh": 226,
+            "nt_offset": 183,
+            "tile": 207,
+            "character": "E",
+            "next_wait": 2
+          },
+          {
+            "index": 31,
+            "refresh": 228,
+            "nt_offset": 184,
+            "tile": 210,
+            "character": "R",
+            "next_wait": 2
+          },
+          {
+            "index": 32,
+            "refresh": 230,
+            "nt_offset": 185,
+            "tile": 215,
+            "character": "-",
+            "next_wait": 2
+          },
+          {
+            "index": 33,
+            "refresh": 232,
+            "nt_offset": 186,
+            "tile": 220,
+            "character": "F",
+            "next_wait": 2
+          },
+          {
+            "index": 34,
+            "refresh": 234,
+            "nt_offset": 187,
+            "tile": 227,
+            "character": "U",
+            "next_wait": 2
+          },
+          {
+            "index": 35,
+            "refresh": 236,
+            "nt_offset": 188,
+            "tile": 210,
+            "character": "R",
+            "next_wait": 2
+          },
+          {
+            "index": 36,
+            "refresh": 238,
+            "nt_offset": 189,
+            "tile": 210,
+            "character": "R",
+            "next_wait": 2
+          },
+          {
+            "index": 37,
+            "refresh": 240,
+            "nt_offset": 190,
+            "tile": 213,
+            "character": "Y",
+            "next_wait": 11
+          },
+          {
+            "index": 38,
+            "refresh": 251,
+            "nt_offset": 248,
+            "tile": 216,
+            "character": "@",
+            "next_wait": 2
+          },
+          {
+            "index": 39,
+            "refresh": 253,
+            "nt_offset": 249,
+            "tile": 214,
+            "character": "$",
+            "next_wait": 2
+          },
+          {
+            "index": 40,
+            "refresh": 255,
+            "nt_offset": 250,
+            "tile": 214,
+            "character": "$",
+            "next_wait": 30
+          }
+        ],
+        "prompt_events": [
+          {
+            "refresh": 285,
+            "nt_offset": 792,
+            "tile": 211,
+            "character": "S"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 793,
+            "tile": 212,
+            "character": "T"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 794,
+            "tile": 206,
+            "character": "A"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 795,
+            "tile": 210,
+            "character": "R"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 796,
+            "tile": 212,
+            "character": "T"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 856,
+            "tile": 210,
+            "character": "R"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 857,
+            "tile": 207,
+            "character": "E"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 858,
+            "tile": 209,
+            "character": "P"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 859,
+            "tile": 208,
+            "character": "L"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 860,
+            "tile": 206,
+            "character": "A"
+          },
+          {
+            "refresh": 285,
+            "nt_offset": 861,
+            "tile": 213,
+            "character": "Y"
+          }
+        ],
+        "text_completion_refresh": 255,
+        "prompt_ready_refresh": 285,
+        "completion_refresh": 285,
+        "completion_refresh_meaning": "Compatibility alias for prompt_ready_refresh; the message itself finishes at text_completion_refresh",
+        "schedule_origin": "First reveal clock NMI after display setup is refresh1",
+        "delay_semantics": "Each wait is the exact interval to the next event; line and phrase waits replace the normal character interval",
+        "input": "Start ignored during typing, the post-message pause, and the prompt publication refresh; a later fresh press is required",
+        "maximum_simultaneous_tile_writes": 15
+      },
+      "font": {
+        "source": "mission01/assets/boot-chr.bin",
+        "source_sha256": "b01031c6aea1365e1c7eb93fd216d20f47ace05e3c25b4999e714fefe74beeb5",
+        "manifest": "mission01/assets/boot-manifest.json",
+        "manifest_sha256": "3fd21eefd0822c883669e0d97a9523585f83ffff9fd32858c0e91b19cb079403",
+        "tiles": {
+          "A": 206,
+          "E": 207,
+          "L": 208,
+          "P": 209,
+          "R": 210,
+          "S": 211,
+          "T": 212,
+          "Y": 213,
+          "$": 214,
+          "-": 215,
+          "@": 216,
+          "B": 217,
+          "C": 218,
+          "D": 219,
+          "F": 220,
+          "H": 221,
+          "I": 222,
+          "K": 223,
+          "M": 224,
+          "N": 225,
+          "O": 226,
+          "U": 227,
+          "V": 228,
+          " ": 0
+        },
+        "foreground_palette": 0,
+        "foreground_index": 3,
+        "foreground_nes_color": 48,
+        "source_shape_preserved": true,
+        "custom_glyphs": {
+          "@": {
+            "rows": [
+              "00111000",
+              "01000100",
+              "01011100",
+              "01010100",
+              "01011100",
+              "01000000",
+              "00111100",
+              "00000000"
+            ],
+            "bytes": [
+              56,
+              68,
+              92,
+              84,
+              92,
+              64,
+              60,
+              0
+            ],
+            "source": "Original5x7 glyph matching the native boot font; eighth row blank"
+          }
+        }
+      },
+      "prompt": [
+        {
+          "column": 24,
+          "row": 24,
+          "text": "START"
+        },
+        {
+          "column": 24,
+          "row": 26,
+          "text": "REPLAY"
+        }
+      ],
+      "message": [
+        {
+          "column": 2,
+          "row": 3,
+          "text": "YOU SAVED"
+        },
+        {
+          "column": 2,
+          "row": 5,
+          "text": "HUMANITY"
+        },
+        {
+          "column": 20,
+          "row": 3,
+          "text": "AND KICKED"
+        },
+        {
+          "column": 20,
+          "row": 5,
+          "text": "CYBER-FURRY"
+        },
+        {
+          "column": 24,
+          "row": 7,
+          "text": "@$$"
+        }
+      ],
+      "message_text": {
+        "left": "YOU SAVED HUMANITY",
+        "right": "AND KICKED CYBER-FURRY @$$"
+      },
+      "prompt_changed_pixels_per_frame": [
+        163,
+        163,
+        163,
+        163,
+        163,
+        163,
+        163,
+        163,
+        163,
+        163
+      ],
+      "message_changed_pixels_per_frame": [
+        603,
+        603,
+        603,
+        603,
+        603,
+        603,
+        603,
+        603,
+        603,
+        603
+      ],
+      "text_changed_pixels_per_frame": [
+        766,
+        766,
+        766,
+        766,
+        766,
+        766,
+        766,
+        766,
+        766,
+        766
+      ],
+      "original_art_tiles_preserved": true,
+      "original_portrait_pixels_preserved_all_frames": true,
+      "animation": {
+        "ticks_per_frame": 12,
+        "frame_count": 10,
+        "update_offsets": [
+          368,
+          369,
+          370
+        ],
+        "frames": [
+          [
+            46,
+            47,
+            48
+          ],
+          [
+            46,
+            200,
+            201
+          ],
+          [
+            202,
+            203,
+            46
+          ],
+          [
+            204,
+            205,
+            46
+          ],
+          [
+            47,
+            48,
+            46
+          ],
+          [
+            200,
+            201,
+            46
+          ],
+          [
+            47,
+            48,
+            46
+          ],
+          [
+            204,
+            205,
+            46
+          ],
+          [
+            202,
+            203,
+            46
+          ],
+          [
+            46,
+            200,
+            201
+          ]
+        ],
+        "green_bbox": [
+          139,
+          89,
+          148,
+          91
+        ],
+        "scan_bounds": [
+          129,
+          89,
+          149,
+          91
+        ],
+        "lens_bounds": [
+          125,
+          89,
+          153,
+          91
+        ],
+        "step_pixels": 2,
+        "margin_pixels": 4,
+        "positions": [
+          139,
+          137,
+          135,
+          133,
+          131,
+          129,
+          131,
+          133,
+          135,
+          137
+        ],
+        "nes_green": 42
+      },
+      "preview_files": [
+        "reveal-preview.png",
+        "reveal-preview-4x.png",
+        "reveal-preview.gif"
+      ],
+      "preview_rgb_by_nes_color": {
+        "15": [
+          0,
+          0,
+          0
+        ],
+        "0": [
+          82,
+          82,
+          82
+        ],
+        "42": [
+          43,
+          244,
+          3
+        ],
+        "48": [
+          255,
+          255,
+          255
+        ],
+        "54": [
+          255,
+          209,
+          199
+        ]
+      }
+    },
+    "ramCode": [
+      {
+        "mission": 3,
+        "runAddress": 30720,
+        "bytes": 1562,
+        "sha256": "6a2bb18ee271ec6f79f4c2a77150d2e2203e894bdef4dab06a6e181f1af4ae92",
+        "file": "mission03-spark-code.bin",
+        "loadTiming": "Every Mission III deployment, after state clear and before enabling rendering/NMI",
+        "sourceCpuAddress": 54541,
+        "sourceRomOffset": 54557,
+        "storage": "Shared presentation bank pair; copied raw into cartridge RAM at deployment"
+      }
+    ],
+    "revealTiming": {
+      "clock": "Reveal-only NMI counter; foreground performs bounded vblank writes",
+      "presentationKind": 4,
+      "clockAddress": 16,
+      "seenClockAddress": 17,
+      "otherPresentations": "Guide uses a separate counter under kind5; other presentation modes leave NMI disabled"
+    },
+    "guideTiming": {
+      "clock": "Guide-only NMI counter; foreground performs64 bounded nametable writes per pose",
+      "presentationKind": 5,
+      "clockAddress": 10,
+      "seenClockAddress": 11,
+      "posePeriodRefreshes": 8,
+      "loopRefreshes": 128
+    },
+    "sharedMissionAssetBytes": 18422,
+    "endingAssetBytes": 205,
+    "revealAssetBytes": 3747,
+    "packedSharedAssetBytes": 20189,
+    "entries": [
+      {
+        "id": 0,
+        "offset": 0,
+        "bytes": 32,
+        "sha256": "35d75682a941cb68e9bfd6ed6f60552f86dd2ca408e2620ef89f26ecef9edbcf"
+      },
+      {
+        "id": 1,
+        "offset": 32,
+        "bytes": 137,
+        "sha256": "a1d63fb1acce5045e7209516bf2263085954cedb3de578eabd65e44c75ae32bd"
+      },
+      {
+        "id": 2,
+        "offset": 169,
+        "bytes": 779,
+        "sha256": "e6b8e7699fa14d08b8e0212865765b4b56e070269cc98df08884d9d745fd652d"
+      },
+      {
+        "id": 3,
+        "offset": 948,
+        "bytes": 939,
+        "sha256": "7349339ec4623f096dc2de7d650e4b37c1113d840bf91e2bb70e17e6ec77dbac"
+      },
+      {
+        "id": 4,
+        "offset": 1887,
+        "bytes": 32,
+        "sha256": "84f420b2e1f9a87b28f2ce0a95bb1c2285358975dd9e5b0a6c259a659ab3b63a"
+      },
+      {
+        "id": 5,
+        "offset": 1919,
+        "bytes": 103,
+        "sha256": "84416fbe6b8b531bf1f6971c4da08d2c648a7fa727248f3b180e57becf2fd2cf"
+      },
+      {
+        "id": 6,
+        "offset": 2022,
+        "bytes": 384,
+        "sha256": "5e0068002490a8c618637f042ccc55c552c97c2054729934492dfecdbb960922"
+      },
+      {
+        "id": 7,
+        "offset": 2406,
+        "bytes": 77,
+        "sha256": "2d376163eebeb4fc97c1e20073ab6b2dfb8265c69f6fa6ebb17c929c1dc18d83"
+      },
+      {
+        "id": 8,
+        "offset": 2483,
+        "bytes": 320,
+        "sha256": "590d8a94c6c5204eec1f4337d006e9e61d933517b02fdaf5ce8d812ed8eea937"
+      },
+      {
+        "id": 9,
+        "offset": 2803,
+        "bytes": 659,
+        "sha256": "dc91bec3f3a34d23d962a9d6c947ef6cc5b2a024ced59476d7cbe81ebc280020"
+      },
+      {
+        "id": 10,
+        "offset": 3462,
+        "bytes": 416,
+        "sha256": "cefd125847b32111be62925539918fd465bc620576e61c974099dfb8b3805318"
+      },
+      {
+        "id": 11,
+        "offset": 3878,
+        "bytes": 1024,
+        "sha256": "21f7ecd30a556a928a6b3b9ee2c79bf24a829f8b57b33e1f52ac5b1fc8d611fd"
+      },
+      {
+        "id": 12,
+        "offset": 4902,
+        "bytes": 329,
+        "sha256": "6e175d9811289e49f7eca2e29e3788c6915a172d3d8db05cceacba54740446bc"
+      },
+      {
+        "id": 13,
+        "offset": 5231,
+        "bytes": 311,
+        "sha256": "c7df937bd7e8b0d8d6dd3c0d88bf58c7d9017a44fb94a637dac94859fc92d8a6"
+      },
+      {
+        "id": 14,
+        "offset": 5542,
+        "bytes": 13,
+        "sha256": "6b21f0319c6d11929d1d8289e9775a740f6f668dddd428de134b526ede80e16d"
+      },
+      {
+        "id": 15,
+        "offset": 5555,
+        "bytes": 1024,
+        "sha256": "eb24728fd250161aafc5230df0cccff4c24f6f3632492bd5e048861bccb6f814"
+      },
+      {
+        "id": 16,
+        "offset": 6579,
+        "bytes": 353,
+        "sha256": "dce277eaa36174cda92032f0b08553889890164db9aae9b94c9c0e5387587337"
+      },
+      {
+        "id": 17,
+        "offset": 6932,
+        "bytes": 569,
+        "sha256": "ba91d0dc935901492c4dfa4b8041c80c4a5bb13de60fc7d95c4efc128fd67a11"
+      },
+      {
+        "id": 18,
+        "offset": 7501,
+        "bytes": 647,
+        "sha256": "8e974e02f1455195981813ce6e549c0cc3c7b9da276ae79dc0642bb640887e78"
+      },
+      {
+        "id": 19,
+        "offset": 8148,
+        "bytes": 1024,
+        "sha256": "0c68069ae893d3c2d4050daa49f7bda2686a32b0df33147845e51dafdea9a6af"
+      },
+      {
+        "id": 20,
+        "offset": 9172,
+        "bytes": 349,
+        "sha256": "6489801b48b5040d9b2161e6a36f5870eeb335a4dd496a0729d4b4d64192b867"
+      },
+      {
+        "id": 21,
+        "offset": 9521,
+        "bytes": 555,
+        "sha256": "39f4a8c77d590fdebd33811600cc8bcb1647c97b2876f8284bea377094b31a4f"
+      },
+      {
+        "id": 22,
+        "offset": 10076,
+        "bytes": 291,
+        "sha256": "78cd3d9672dc85109e036a15e6a458954ba4d70b8ebc0fe8b32f2a9b7f7c83c1"
+      },
+      {
+        "id": 23,
+        "offset": 10367,
+        "bytes": 1024,
+        "sha256": "a0931a8febc092f727f9e7b5a51ed1c10abf23ffbaf0befbebdc8d9ba180b3e1"
+      },
+      {
+        "id": 24,
+        "offset": 11391,
+        "bytes": 387,
+        "sha256": "346e84476a4ce06f80dfe51d567f4be3f72a7a767cdf01effe42c8b7c89fc62c"
+      },
+      {
+        "id": 25,
+        "offset": 11778,
+        "bytes": 635,
+        "sha256": "90c2fcb478bc4484c07a62325183d98a3686082b4fde9254a9ff0015f7dd9457"
+      },
+      {
+        "id": 26,
+        "offset": 12413,
+        "bytes": 597,
+        "sha256": "2caf736ac49b6222b92d2db8106455b2d7906eedcd81aa7965ed5513a8b70812"
+      },
+      {
+        "id": 27,
+        "offset": 13010,
+        "bytes": 137,
+        "sha256": "6786805d0821eb32f0e22ed2264f6dfd4dc8af1db778f51326870ab2a26119b5"
+      },
+      {
+        "id": 28,
+        "offset": 13147,
+        "bytes": 627,
+        "sha256": "d6fce77ada215c6e48b29454fb03b0ae8995f5fe38d7b020f48d968f22e48be6"
+      },
+      {
+        "id": 29,
+        "offset": 13774,
+        "bytes": 416,
+        "sha256": "b4963b94a20a97856333dc37710110ae24e359dec43c04c6e4f0f98c70fc8ae5"
+      },
+      {
+        "id": 30,
+        "offset": 14190,
+        "bytes": 151,
+        "sha256": "065f2aa234e64c4a975f6e39ca6c31d5779edcfdc28f7638b1788d68777164ae"
+      },
+      {
+        "id": 31,
+        "offset": 14341,
+        "bytes": 783,
+        "sha256": "ce2db895e8cbe281300feb920fe7aa78ebfec8764ab81ca9b2ead720ce063cd8"
+      },
+      {
+        "id": 32,
+        "offset": 15124,
+        "bytes": 320,
+        "sha256": "c614ae2f244f772bd33574fbe9e66d3a0b97f3b462c43224c2e86e0a8cfb9154"
+      },
+      {
+        "id": 33,
+        "offset": 15444,
+        "bytes": 611,
+        "sha256": "a272002e415bc2a09ccde0af91a64f39f67db86b3ccb4fae9e3e1b42c224f52c"
+      },
+      {
+        "id": 34,
+        "offset": 16055,
+        "bytes": 416,
+        "sha256": "57c0ca02c1275b61b3f51f60925a3ab51a87e04082fa6fbbc440da08208692fb"
+      },
+      {
+        "id": 35,
+        "offset": 16471,
+        "bytes": 121,
+        "sha256": "eabdb0a1a1aa34cca6088c6ce48d0f2c6e223ce068377e5828ee823d5bb7ac1a"
+      },
+      {
+        "id": 36,
+        "offset": 16592,
+        "bytes": 783,
+        "sha256": "55fe294c92f799a87772004a95521ae44d8556e19fe6c9443b39daaa22236079"
+      },
+      {
+        "id": 37,
+        "offset": 17375,
+        "bytes": 631,
+        "sha256": "badb1b81eb37fb8ee289a3bfacb50dc154d39ebdbfb50c0ac3b29b6a076d347e"
+      },
+      {
+        "id": 38,
+        "offset": 18006,
+        "bytes": 416,
+        "sha256": "c5c442b1bde382f4410007ca15123077d429358b6b7adde3ace944422544ae16"
+      },
+      {
+        "id": 39,
+        "offset": 18422,
+        "bytes": 205,
+        "sha256": "cc98bf0008093caea43cdba70a9f8835b0f7a26acfbfae8a7016b1b2c9ff4eaa",
+        "role": "Campaign ending text"
+      },
+      {
+        "id": 40,
+        "offset": 18627,
+        "bytes": 1562,
+        "sha256": "6a2bb18ee271ec6f79f4c2a77150d2e2203e894bdef4dab06a6e181f1af4ae92",
+        "role": "Mission III RAM-resident spark code"
+      }
+    ],
+    "references": [
+      {
+        "mission": "mission01",
+        "file": "palette.bin",
+        "entry": 0
+      },
+      {
+        "mission": "mission01",
+        "file": "nametable.bin",
+        "entry": 1
+      },
+      {
+        "mission": "mission01",
+        "file": "chr.bin",
+        "entry": 2
+      },
+      {
+        "mission": "mission01",
+        "file": "boot-chr.rle",
+        "entry": 3
+      },
+      {
+        "mission": "mission01",
+        "file": "presentation-palette.bin",
+        "entry": 4
+      },
+      {
+        "mission": "mission01",
+        "file": "boot-nametable.rle",
+        "entry": 5
+      },
+      {
+        "mission": "mission01",
+        "file": "boot-lines.bin",
+        "entry": 6
+      },
+      {
+        "mission": "mission01",
+        "file": "shutdown-nametable.rle",
+        "entry": 7
+      },
+      {
+        "mission": "mission01",
+        "file": "shutdown-lines.bin",
+        "entry": 8
+      },
+      {
+        "mission": "mission01",
+        "file": "briefing-nametable.rle",
+        "entry": 9
+      },
+      {
+        "mission": "mission01",
+        "file": "completion-lines.bin",
+        "entry": 10
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page0-poses.bin",
+        "entry": 11
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page0-nametable.rle",
+        "entry": 12
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page0-chr-a.rle",
+        "entry": 13
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page0-chr-b.rle",
+        "entry": 14
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page1-poses.bin",
+        "entry": 15
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page1-nametable.rle",
+        "entry": 16
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page1-chr-a.rle",
+        "entry": 17
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page1-chr-b.rle",
+        "entry": 18
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page2-poses.bin",
+        "entry": 19
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page2-nametable.rle",
+        "entry": 20
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page2-chr-a.rle",
+        "entry": 21
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page2-chr-b.rle",
+        "entry": 22
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page3-poses.bin",
+        "entry": 23
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page3-nametable.rle",
+        "entry": 24
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page3-chr-a.rle",
+        "entry": 25
+      },
+      {
+        "mission": "mission01",
+        "file": "guide-page3-chr-b.rle",
+        "entry": 26
+      },
+      {
+        "mission": "mission02",
+        "file": "palette.bin",
+        "entry": 0
+      },
+      {
+        "mission": "mission02",
+        "file": "nametable.bin",
+        "entry": 27
+      },
+      {
+        "mission": "mission02",
+        "file": "chr.bin",
+        "entry": 2
+      },
+      {
+        "mission": "mission02",
+        "file": "boot-chr.rle",
+        "entry": 3
+      },
+      {
+        "mission": "mission02",
+        "file": "presentation-palette.bin",
+        "entry": 4
+      },
+      {
+        "mission": "mission02",
+        "file": "boot-nametable.rle",
+        "entry": 5
+      },
+      {
+        "mission": "mission02",
+        "file": "boot-lines.bin",
+        "entry": 6
+      },
+      {
+        "mission": "mission02",
+        "file": "shutdown-nametable.rle",
+        "entry": 7
+      },
+      {
+        "mission": "mission02",
+        "file": "shutdown-lines.bin",
+        "entry": 8
+      },
+      {
+        "mission": "mission02",
+        "file": "briefing-nametable.rle",
+        "entry": 28
+      },
+      {
+        "mission": "mission02",
+        "file": "completion-lines.bin",
+        "entry": 29
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page0-poses.bin",
+        "entry": 11
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page0-nametable.rle",
+        "entry": 12
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page0-chr-a.rle",
+        "entry": 13
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page0-chr-b.rle",
+        "entry": 14
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page1-poses.bin",
+        "entry": 15
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page1-nametable.rle",
+        "entry": 16
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page1-chr-a.rle",
+        "entry": 17
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page1-chr-b.rle",
+        "entry": 18
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page2-poses.bin",
+        "entry": 19
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page2-nametable.rle",
+        "entry": 20
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page2-chr-a.rle",
+        "entry": 21
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page2-chr-b.rle",
+        "entry": 22
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page3-poses.bin",
+        "entry": 23
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page3-nametable.rle",
+        "entry": 24
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page3-chr-a.rle",
+        "entry": 25
+      },
+      {
+        "mission": "mission02",
+        "file": "guide-page3-chr-b.rle",
+        "entry": 26
+      },
+      {
+        "mission": "mission03",
+        "file": "palette.bin",
+        "entry": 0
+      },
+      {
+        "mission": "mission03",
+        "file": "nametable.bin",
+        "entry": 30
+      },
+      {
+        "mission": "mission03",
+        "file": "chr.bin",
+        "entry": 31
+      },
+      {
+        "mission": "mission03",
+        "file": "boot-chr.rle",
+        "entry": 3
+      },
+      {
+        "mission": "mission03",
+        "file": "presentation-palette.bin",
+        "entry": 4
+      },
+      {
+        "mission": "mission03",
+        "file": "boot-nametable.rle",
+        "entry": 5
+      },
+      {
+        "mission": "mission03",
+        "file": "boot-lines.bin",
+        "entry": 6
+      },
+      {
+        "mission": "mission03",
+        "file": "shutdown-nametable.rle",
+        "entry": 7
+      },
+      {
+        "mission": "mission03",
+        "file": "shutdown-lines.bin",
+        "entry": 32
+      },
+      {
+        "mission": "mission03",
+        "file": "briefing-nametable.rle",
+        "entry": 33
+      },
+      {
+        "mission": "mission03",
+        "file": "completion-lines.bin",
+        "entry": 34
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page0-poses.bin",
+        "entry": 11
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page0-nametable.rle",
+        "entry": 12
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page0-chr-a.rle",
+        "entry": 13
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page0-chr-b.rle",
+        "entry": 14
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page1-poses.bin",
+        "entry": 15
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page1-nametable.rle",
+        "entry": 16
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page1-chr-a.rle",
+        "entry": 17
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page1-chr-b.rle",
+        "entry": 18
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page2-poses.bin",
+        "entry": 19
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page2-nametable.rle",
+        "entry": 20
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page2-chr-a.rle",
+        "entry": 21
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page2-chr-b.rle",
+        "entry": 22
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page3-poses.bin",
+        "entry": 23
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page3-nametable.rle",
+        "entry": 24
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page3-chr-a.rle",
+        "entry": 25
+      },
+      {
+        "mission": "mission03",
+        "file": "guide-page3-chr-b.rle",
+        "entry": 26
+      },
+      {
+        "mission": "mission04",
+        "file": "palette.bin",
+        "entry": 0
+      },
+      {
+        "mission": "mission04",
+        "file": "nametable.bin",
+        "entry": 35
+      },
+      {
+        "mission": "mission04",
+        "file": "chr.bin",
+        "entry": 36
+      },
+      {
+        "mission": "mission04",
+        "file": "boot-chr.rle",
+        "entry": 3
+      },
+      {
+        "mission": "mission04",
+        "file": "presentation-palette.bin",
+        "entry": 4
+      },
+      {
+        "mission": "mission04",
+        "file": "boot-nametable.rle",
+        "entry": 5
+      },
+      {
+        "mission": "mission04",
+        "file": "boot-lines.bin",
+        "entry": 6
+      },
+      {
+        "mission": "mission04",
+        "file": "shutdown-nametable.rle",
+        "entry": 7
+      },
+      {
+        "mission": "mission04",
+        "file": "shutdown-lines.bin",
+        "entry": 32
+      },
+      {
+        "mission": "mission04",
+        "file": "briefing-nametable.rle",
+        "entry": 37
+      },
+      {
+        "mission": "mission04",
+        "file": "completion-lines.bin",
+        "entry": 38
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page0-poses.bin",
+        "entry": 11
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page0-nametable.rle",
+        "entry": 12
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page0-chr-a.rle",
+        "entry": 13
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page0-chr-b.rle",
+        "entry": 14
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page1-poses.bin",
+        "entry": 15
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page1-nametable.rle",
+        "entry": 16
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page1-chr-a.rle",
+        "entry": 17
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page1-chr-b.rle",
+        "entry": 18
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page2-poses.bin",
+        "entry": 19
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page2-nametable.rle",
+        "entry": 20
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page2-chr-a.rle",
+        "entry": 21
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page2-chr-b.rle",
+        "entry": 22
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page3-poses.bin",
+        "entry": 23
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page3-nametable.rle",
+        "entry": 24
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page3-chr-a.rle",
+        "entry": 25
+      },
+      {
+        "mission": "mission04",
+        "file": "guide-page3-chr-b.rle",
+        "entry": 26
+      },
+      {
+        "mission": "campaign",
+        "file": "ending-assets.bin",
+        "entry": 39
+      }
+    ],
+    "sha256BeforeBridge": "d9a10d4873902174ecb54681cd1784a0f40c12e8e263c12906b207ee06a98dcd"
+  },
+  "helperBanks": [
+    {
+      "lower": 6,
+      "upper": 7,
+      "mission": 1
+    },
+    {
+      "lower": 10,
+      "upper": 11,
+      "mission": 2
+    },
+    {
+      "lower": 14,
+      "upper": 15,
+      "mission": 4
+    }
+  ],
+  "reservedPairs": [],
+  "remainingReservedWindowBytes": 0,
+  "reservedPolicy": "Helper pairs6/7,10/11,14/15 overlay producer-only spark code. MissionIII spark code loads from shared presentation into $7800 cartridge RAM on deployment",
+  "ramCode": [
+    {
+      "mission": 3,
+      "runAddress": 30720,
+      "bytes": 1562,
+      "sha256": "6a2bb18ee271ec6f79f4c2a77150d2e2203e894bdef4dab06a6e181f1af4ae92",
+      "file": "mission03-spark-code.bin",
+      "loadTiming": "Every Mission III deployment, after state clear and before enabling rendering/NMI",
+      "sourceCpuAddress": 54541,
+      "sourceRomOffset": 54557,
+      "storage": "Shared presentation bank pair; copied raw into cartridge RAM at deployment"
+    }
+  ],
+  "musicIncluded": false,
+  "campaignFlow": {
+    "startMission": 1,
+    "missionOrder": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "defeat": "Retry the current mission",
+    "timeout": "Retry Mission 04",
+    "finalSuccess": "Results, terminal ending, Chungus-6502 reveal, replay from Mission 01",
+    "transitionInput": "Fresh Start press after the current screen is ready"
+  },
+  "guideRotation": {
+    "poses": 16,
+    "posePeriodRefreshes": 8,
+    "loopRefreshes": 128,
+    "axis": "Vertical Y axis; horizontal 360-degree rotation",
+    "pitchDegrees": 18,
+    "yawOffsetDegrees": 11.25,
+    "preloadedItemTiles": 160,
+    "nametableBytesPerPose": 64,
+    "additionalGameplayRAMBytes": 0,
+    "runtimeProjection": false,
+    "clock": "Guide-only NMI counter, cleared on return/deploy"
+  },
+  "coverView": {
+    "retained": true,
+    "default": "Opaque rack",
+    "input": "Gameplay Select toggles rack opacity; briefing Select opens System Guide",
+    "mechanics": "Player, enemy, projectile and shot collision unchanged"
+  },
+  "reveal": {
+    "source": "presentation/reveal-source",
+    "source_note": "Adapted from a user-supplied Big Chungus reference during development; see docs/ASSETS.md for provenance and licensing scope.",
+    "original_sources": {
+      "chr.bin": {
+        "bytes": 8192,
+        "sha256": "86b0c9740c20f65246ddc7f643d2c2be4cb062b6bd3819605c592ebcaa966529",
+        "source_file": "presentation/reveal-source/chr.bin"
+      },
+      "nametable.bin": {
+        "bytes": 1024,
+        "sha256": "1c76c57bfcf6d9676163fe79c4f8036c97ee43254da6ccffde1d2a1ea58e8eaf",
+        "source_file": "presentation/reveal-source/nametable.bin"
+      },
+      "palette.bin": {
+        "bytes": 16,
+        "sha256": "e2dc4f66e06297e34b4bf9093a08c1da6201aaee6a6649b7e3cdf15d718f841e",
+        "source_file": "presentation/reveal-source/palette.bin"
+      },
+      "visor.json": {
+        "bytes": 896,
+        "sha256": "9e623bd74e5ded7d4facbecd7105dcf5e92c2d8ec6ba9aa1902fe2c3c01a3f24",
+        "source_file": "presentation/reveal-source/visor.json"
+      },
+      "assets.json": {
+        "bytes": 445,
+        "sha256": "5a2119200b867c8b0b487a290cbf92c5493206656ec0a2fd6b92df0933de553c",
+        "source_file": "presentation/reveal-source/assets.json"
+      }
+    },
+    "screen": [
+      256,
+      240
+    ],
+    "art_tiles": 206,
+    "font_tiles": 23,
+    "tiles_used": 229,
+    "tile_capacity": 256,
+    "palette_count": 4,
+    "sprite_palette": "All16 entries $0F (black); screen uses background only.",
+    "files": {
+      "reveal-chr.bin": {
+        "bytes": 8192,
+        "sha256": "818fc8900a2c9de8e9276f34bb480f4d4e9aa50480d29c649a29a546c9d23276"
+      },
+      "reveal-nt.bin": {
+        "bytes": 1024,
+        "sha256": "b409e07f6af7b0b9a9b7999c711019fefc29175c379e2b37e8f7ebb20c051f97"
+      },
+      "reveal-initial-nt.bin": {
+        "bytes": 1024,
+        "sha256": "1c76c57bfcf6d9676163fe79c4f8036c97ee43254da6ccffde1d2a1ea58e8eaf"
+      },
+      "reveal-palette.bin": {
+        "bytes": 32,
+        "sha256": "efde2dc84613e8510f2301cce7a5bb9232406c15154b122e1961fd64d982c1a1"
+      },
+      "reveal-chr.rle": {
+        "bytes": 2943,
+        "sha256": "5ead9c85320cfc8d72449a0be455c779889ce736caa0c12c7089a6fc1772359f"
+      },
+      "reveal-nt.rle": {
+        "bytes": 633,
+        "sha256": "f95a201c3cda29790f80db6d958ed8defb5f40976269841842bcc874c39af1de"
+      },
+      "reveal-initial-nt.rle": {
+        "bytes": 519,
+        "sha256": "ccbb4a295688e75fbb67c12af1fc3814b81b02e0aecc5fa0598c3ae241c417e0"
+      },
+      "reveal-palette.rle": {
+        "bytes": 35,
+        "sha256": "8953f75d4f525c9a66ce18372233de2fac7ca821dc197f66cf818d6e2eaee8bc"
+      }
+    },
+    "raw_chr_file": "reveal-chr.bin",
+    "raw_nt_file": "reveal-nt.bin",
+    "raw_palette_file": "reveal-palette.bin",
+    "chr_file": "reveal-chr.rle",
+    "nt_file": "reveal-initial-nt.rle",
+    "palette_file": "reveal-palette.bin",
+    "initial_raw_nt_file": "reveal-initial-nt.bin",
+    "initial_nt_file": "reveal-initial-nt.rle",
+    "final_raw_nt_file": "reveal-nt.bin",
+    "final_nt_file": "reveal-nt.rle",
+    "rle_format": "count,value pairs; count1..255; final zero count",
+    "included_bytes": 3747,
+    "compressedAssetBytes": 3462,
+    "paletteBytes": 32,
+    "animationTableBytes": 56,
+    "textTableBytes": 197,
+    "typing": {
+      "initial_delay_refreshes": 30,
+      "character_interval_refreshes": 2,
+      "line_interval_refreshes": 11,
+      "phrase_interval_refreshes": 120,
+      "post_message_pause_refreshes": 30,
+      "spaces_consume_interval": true,
+      "events": [
+        {
+          "index": 0,
+          "refresh": 30,
+          "nt_offset": 98,
+          "tile": 213,
+          "character": "Y",
+          "next_wait": 2
+        },
+        {
+          "index": 1,
+          "refresh": 32,
+          "nt_offset": 99,
+          "tile": 226,
+          "character": "O",
+          "next_wait": 2
+        },
+        {
+          "index": 2,
+          "refresh": 34,
+          "nt_offset": 100,
+          "tile": 227,
+          "character": "U",
+          "next_wait": 2
+        },
+        {
+          "index": 3,
+          "refresh": 36,
+          "nt_offset": 101,
+          "tile": 0,
+          "character": " ",
+          "next_wait": 2
+        },
+        {
+          "index": 4,
+          "refresh": 38,
+          "nt_offset": 102,
+          "tile": 211,
+          "character": "S",
+          "next_wait": 2
+        },
+        {
+          "index": 5,
+          "refresh": 40,
+          "nt_offset": 103,
+          "tile": 206,
+          "character": "A",
+          "next_wait": 2
+        },
+        {
+          "index": 6,
+          "refresh": 42,
+          "nt_offset": 104,
+          "tile": 228,
+          "character": "V",
+          "next_wait": 2
+        },
+        {
+          "index": 7,
+          "refresh": 44,
+          "nt_offset": 105,
+          "tile": 207,
+          "character": "E",
+          "next_wait": 2
+        },
+        {
+          "index": 8,
+          "refresh": 46,
+          "nt_offset": 106,
+          "tile": 219,
+          "character": "D",
+          "next_wait": 11
+        },
+        {
+          "index": 9,
+          "refresh": 57,
+          "nt_offset": 162,
+          "tile": 221,
+          "character": "H",
+          "next_wait": 2
+        },
+        {
+          "index": 10,
+          "refresh": 59,
+          "nt_offset": 163,
+          "tile": 227,
+          "character": "U",
+          "next_wait": 2
+        },
+        {
+          "index": 11,
+          "refresh": 61,
+          "nt_offset": 164,
+          "tile": 224,
+          "character": "M",
+          "next_wait": 2
+        },
+        {
+          "index": 12,
+          "refresh": 63,
+          "nt_offset": 165,
+          "tile": 206,
+          "character": "A",
+          "next_wait": 2
+        },
+        {
+          "index": 13,
+          "refresh": 65,
+          "nt_offset": 166,
+          "tile": 225,
+          "character": "N",
+          "next_wait": 2
+        },
+        {
+          "index": 14,
+          "refresh": 67,
+          "nt_offset": 167,
+          "tile": 222,
+          "character": "I",
+          "next_wait": 2
+        },
+        {
+          "index": 15,
+          "refresh": 69,
+          "nt_offset": 168,
+          "tile": 212,
+          "character": "T",
+          "next_wait": 2
+        },
+        {
+          "index": 16,
+          "refresh": 71,
+          "nt_offset": 169,
+          "tile": 213,
+          "character": "Y",
+          "next_wait": 120
+        },
+        {
+          "index": 17,
+          "refresh": 191,
+          "nt_offset": 116,
+          "tile": 206,
+          "character": "A",
+          "next_wait": 2
+        },
+        {
+          "index": 18,
+          "refresh": 193,
+          "nt_offset": 117,
+          "tile": 225,
+          "character": "N",
+          "next_wait": 2
+        },
+        {
+          "index": 19,
+          "refresh": 195,
+          "nt_offset": 118,
+          "tile": 219,
+          "character": "D",
+          "next_wait": 2
+        },
+        {
+          "index": 20,
+          "refresh": 197,
+          "nt_offset": 119,
+          "tile": 0,
+          "character": " ",
+          "next_wait": 2
+        },
+        {
+          "index": 21,
+          "refresh": 199,
+          "nt_offset": 120,
+          "tile": 223,
+          "character": "K",
+          "next_wait": 2
+        },
+        {
+          "index": 22,
+          "refresh": 201,
+          "nt_offset": 121,
+          "tile": 222,
+          "character": "I",
+          "next_wait": 2
+        },
+        {
+          "index": 23,
+          "refresh": 203,
+          "nt_offset": 122,
+          "tile": 218,
+          "character": "C",
+          "next_wait": 2
+        },
+        {
+          "index": 24,
+          "refresh": 205,
+          "nt_offset": 123,
+          "tile": 223,
+          "character": "K",
+          "next_wait": 2
+        },
+        {
+          "index": 25,
+          "refresh": 207,
+          "nt_offset": 124,
+          "tile": 207,
+          "character": "E",
+          "next_wait": 2
+        },
+        {
+          "index": 26,
+          "refresh": 209,
+          "nt_offset": 125,
+          "tile": 219,
+          "character": "D",
+          "next_wait": 11
+        },
+        {
+          "index": 27,
+          "refresh": 220,
+          "nt_offset": 180,
+          "tile": 218,
+          "character": "C",
+          "next_wait": 2
+        },
+        {
+          "index": 28,
+          "refresh": 222,
+          "nt_offset": 181,
+          "tile": 213,
+          "character": "Y",
+          "next_wait": 2
+        },
+        {
+          "index": 29,
+          "refresh": 224,
+          "nt_offset": 182,
+          "tile": 217,
+          "character": "B",
+          "next_wait": 2
+        },
+        {
+          "index": 30,
+          "refresh": 226,
+          "nt_offset": 183,
+          "tile": 207,
+          "character": "E",
+          "next_wait": 2
+        },
+        {
+          "index": 31,
+          "refresh": 228,
+          "nt_offset": 184,
+          "tile": 210,
+          "character": "R",
+          "next_wait": 2
+        },
+        {
+          "index": 32,
+          "refresh": 230,
+          "nt_offset": 185,
+          "tile": 215,
+          "character": "-",
+          "next_wait": 2
+        },
+        {
+          "index": 33,
+          "refresh": 232,
+          "nt_offset": 186,
+          "tile": 220,
+          "character": "F",
+          "next_wait": 2
+        },
+        {
+          "index": 34,
+          "refresh": 234,
+          "nt_offset": 187,
+          "tile": 227,
+          "character": "U",
+          "next_wait": 2
+        },
+        {
+          "index": 35,
+          "refresh": 236,
+          "nt_offset": 188,
+          "tile": 210,
+          "character": "R",
+          "next_wait": 2
+        },
+        {
+          "index": 36,
+          "refresh": 238,
+          "nt_offset": 189,
+          "tile": 210,
+          "character": "R",
+          "next_wait": 2
+        },
+        {
+          "index": 37,
+          "refresh": 240,
+          "nt_offset": 190,
+          "tile": 213,
+          "character": "Y",
+          "next_wait": 11
+        },
+        {
+          "index": 38,
+          "refresh": 251,
+          "nt_offset": 248,
+          "tile": 216,
+          "character": "@",
+          "next_wait": 2
+        },
+        {
+          "index": 39,
+          "refresh": 253,
+          "nt_offset": 249,
+          "tile": 214,
+          "character": "$",
+          "next_wait": 2
+        },
+        {
+          "index": 40,
+          "refresh": 255,
+          "nt_offset": 250,
+          "tile": 214,
+          "character": "$",
+          "next_wait": 30
+        }
+      ],
+      "prompt_events": [
+        {
+          "refresh": 285,
+          "nt_offset": 792,
+          "tile": 211,
+          "character": "S"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 793,
+          "tile": 212,
+          "character": "T"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 794,
+          "tile": 206,
+          "character": "A"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 795,
+          "tile": 210,
+          "character": "R"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 796,
+          "tile": 212,
+          "character": "T"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 856,
+          "tile": 210,
+          "character": "R"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 857,
+          "tile": 207,
+          "character": "E"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 858,
+          "tile": 209,
+          "character": "P"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 859,
+          "tile": 208,
+          "character": "L"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 860,
+          "tile": 206,
+          "character": "A"
+        },
+        {
+          "refresh": 285,
+          "nt_offset": 861,
+          "tile": 213,
+          "character": "Y"
+        }
+      ],
+      "text_completion_refresh": 255,
+      "prompt_ready_refresh": 285,
+      "completion_refresh": 285,
+      "completion_refresh_meaning": "Compatibility alias for prompt_ready_refresh; the message itself finishes at text_completion_refresh",
+      "schedule_origin": "First reveal clock NMI after display setup is refresh1",
+      "delay_semantics": "Each wait is the exact interval to the next event; line and phrase waits replace the normal character interval",
+      "input": "Start ignored during typing, the post-message pause, and the prompt publication refresh; a later fresh press is required",
+      "maximum_simultaneous_tile_writes": 15
+    },
+    "font": {
+      "source": "mission01/assets/boot-chr.bin",
+      "source_sha256": "b01031c6aea1365e1c7eb93fd216d20f47ace05e3c25b4999e714fefe74beeb5",
+      "manifest": "mission01/assets/boot-manifest.json",
+      "manifest_sha256": "3fd21eefd0822c883669e0d97a9523585f83ffff9fd32858c0e91b19cb079403",
+      "tiles": {
+        "A": 206,
+        "E": 207,
+        "L": 208,
+        "P": 209,
+        "R": 210,
+        "S": 211,
+        "T": 212,
+        "Y": 213,
+        "$": 214,
+        "-": 215,
+        "@": 216,
+        "B": 217,
+        "C": 218,
+        "D": 219,
+        "F": 220,
+        "H": 221,
+        "I": 222,
+        "K": 223,
+        "M": 224,
+        "N": 225,
+        "O": 226,
+        "U": 227,
+        "V": 228,
+        " ": 0
+      },
+      "foreground_palette": 0,
+      "foreground_index": 3,
+      "foreground_nes_color": 48,
+      "source_shape_preserved": true,
+      "custom_glyphs": {
+        "@": {
+          "rows": [
+            "00111000",
+            "01000100",
+            "01011100",
+            "01010100",
+            "01011100",
+            "01000000",
+            "00111100",
+            "00000000"
+          ],
+          "bytes": [
+            56,
+            68,
+            92,
+            84,
+            92,
+            64,
+            60,
+            0
+          ],
+          "source": "Original5x7 glyph matching the native boot font; eighth row blank"
+        }
+      }
+    },
+    "prompt": [
+      {
+        "column": 24,
+        "row": 24,
+        "text": "START"
+      },
+      {
+        "column": 24,
+        "row": 26,
+        "text": "REPLAY"
+      }
+    ],
+    "message": [
+      {
+        "column": 2,
+        "row": 3,
+        "text": "YOU SAVED"
+      },
+      {
+        "column": 2,
+        "row": 5,
+        "text": "HUMANITY"
+      },
+      {
+        "column": 20,
+        "row": 3,
+        "text": "AND KICKED"
+      },
+      {
+        "column": 20,
+        "row": 5,
+        "text": "CYBER-FURRY"
+      },
+      {
+        "column": 24,
+        "row": 7,
+        "text": "@$$"
+      }
+    ],
+    "message_text": {
+      "left": "YOU SAVED HUMANITY",
+      "right": "AND KICKED CYBER-FURRY @$$"
+    },
+    "prompt_changed_pixels_per_frame": [
+      163,
+      163,
+      163,
+      163,
+      163,
+      163,
+      163,
+      163,
+      163,
+      163
+    ],
+    "message_changed_pixels_per_frame": [
+      603,
+      603,
+      603,
+      603,
+      603,
+      603,
+      603,
+      603,
+      603,
+      603
+    ],
+    "text_changed_pixels_per_frame": [
+      766,
+      766,
+      766,
+      766,
+      766,
+      766,
+      766,
+      766,
+      766,
+      766
+    ],
+    "original_art_tiles_preserved": true,
+    "original_portrait_pixels_preserved_all_frames": true,
+    "animation": {
+      "ticks_per_frame": 12,
+      "frame_count": 10,
+      "update_offsets": [
+        368,
+        369,
+        370
+      ],
+      "frames": [
+        [
+          46,
+          47,
+          48
+        ],
+        [
+          46,
+          200,
+          201
+        ],
+        [
+          202,
+          203,
+          46
+        ],
+        [
+          204,
+          205,
+          46
+        ],
+        [
+          47,
+          48,
+          46
+        ],
+        [
+          200,
+          201,
+          46
+        ],
+        [
+          47,
+          48,
+          46
+        ],
+        [
+          204,
+          205,
+          46
+        ],
+        [
+          202,
+          203,
+          46
+        ],
+        [
+          46,
+          200,
+          201
+        ]
+      ],
+      "green_bbox": [
+        139,
+        89,
+        148,
+        91
+      ],
+      "scan_bounds": [
+        129,
+        89,
+        149,
+        91
+      ],
+      "lens_bounds": [
+        125,
+        89,
+        153,
+        91
+      ],
+      "step_pixels": 2,
+      "margin_pixels": 4,
+      "positions": [
+        139,
+        137,
+        135,
+        133,
+        131,
+        129,
+        131,
+        133,
+        135,
+        137
+      ],
+      "nes_green": 42
+    },
+    "preview_files": [
+      "reveal-preview.png",
+      "reveal-preview-4x.png",
+      "reveal-preview.gif"
+    ],
+    "preview_rgb_by_nes_color": {
+      "15": [
+        0,
+        0,
+        0
+      ],
+      "0": [
+        82,
+        82,
+        82
+      ],
+      "42": [
+        43,
+        244,
+        3
+      ],
+      "48": [
+        255,
+        255,
+        255
+      ],
+      "54": [
+        255,
+        209,
+        199
+      ]
+    }
+  },
+  "checks": [
+    "verification/banking-checks.json",
+    "verification/system-guide-checks.json",
+    "verification/spark-ram-restore-checks.json",
+    "verification/reveal-typewriter-jsnes.json"
+  ]
+}
